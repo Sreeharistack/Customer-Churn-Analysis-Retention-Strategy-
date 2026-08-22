@@ -567,8 +567,7 @@ Customer-Churn-Analysis-Retention-Strategy/
 │
 ├── 📄 .gitignore
 │
-├── 📁 data/
-│   └── README.md
+├── 📄 LICENSE  
 │
 └── 📁 images/
     ├── churn_distribution.png
